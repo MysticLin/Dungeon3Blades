@@ -1,0 +1,52 @@
+# ================= Unity =================
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# ================= 工具脚手架（非游戏代码） =================
+/Assets/WorkbenchBridge/
+/Assets/WorkbenchBridge.meta
+/Assets/Generated/
+/Assets/Generated.meta
+/ProjectSettings/WorkbenchBridge.json
+
+# ================= 第三方美术源文件 =================
+# 许可证禁止再分发（Bitcrawl / Dungeons 3.0），详见 README「素材来源」。
+# 保留同名的 .meta 文件以维持 GUID，重新放入源图后引用会自动恢复。
+/Assets/Sprites/Picture/Animated_Decorations_sheet.png
+/Assets/Sprites/Picture/Tileset.png
+/Assets/Sprites/Picture/Knight-Idle-Original.png
+/Assets/Sprites/Picture/Knight-Run-Original.png
+/Assets/Sprites/Picture/Knight-Swing-Original.png
+/Assets/Sprites/Picture/Knight-Walk-Original.png
+/Assets/Sprites/Picture/Original Swords.png
+
+# ================= IDE / 构建产物 =================
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+.vsconfig
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ================= 系统 / 杂项 =================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+sysinfo.txt
+*.stackdump
