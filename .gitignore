@@ -21,6 +21,8 @@
 # 保留同名的 .meta 文件以维持 GUID，重新放入源图后引用会自动恢复。
 /Assets/Sprites/Picture/Animated_Decorations_sheet.png
 /Assets/Sprites/Picture/Tileset.png
+/Assets/Sprites/Picture/Animation_Normal_Outline_*.png
+/Assets/Sprites/Picture/Animation_Thick_Outline_*.png
 /Assets/Sprites/Picture/Knight-Idle-Original.png
 /Assets/Sprites/Picture/Knight-Run-Original.png
 /Assets/Sprites/Picture/Knight-Swing-Original.png

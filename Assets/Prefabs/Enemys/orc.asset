@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a274b2a08132ca4487ffc5000d1744f, type: 3}
+  m_Name: orc
+  m_EditorClassIdentifier: 
+  Id: orc
+  DisplayName: "\u517D\u4EBA"
+  IsBoss: 0
+  MaxHealth: 48
+  MoveSpeed: 1.9
+  Damage: 13
+  DetectRange: 5.5
+  AttackRange: 0.95
+  AttackPause: 0.3
+  KnockbackResistance: 0.25
+  LeashRange: 10
+  IdleFrames:
+  - {fileID: -1654994323, guid: 4b1d475530d6b7943b03c6b412a45593, type: 3}
+  - {fileID: -1096050508, guid: 4b1d475530d6b7943b03c6b412a45593, type: 3}
+  - {fileID: -1902013509, guid: 4b1d475530d6b7943b03c6b412a45593, type: 3}
+  - {fileID: 1955016945, guid: 4b1d475530d6b7943b03c6b412a45593, type: 3}
+  IdleFps: 7
+  Scale: 1.1

@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace DungeonThreeBlades.Data
 {
-    [CreateAssetMenu(fileName ="Eeemy_",menuName ="ThreeBlades/Enemy Data")]
+    [CreateAssetMenu(fileName ="Enemy" +"_",menuName ="ThreeBlades/Enemy Data")]
     public class EnemyData : ScriptableObject
     {
         [Header("基础")]
