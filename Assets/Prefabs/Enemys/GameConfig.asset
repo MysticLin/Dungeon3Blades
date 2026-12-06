@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31dc3beaa76075a41a2c4477a5bac44f, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: 
+  TotalFloors: 5
+  HpPerFloor: 0.35
+  DamagePerFloor: 0.15
+  ExtraEnemiesPerFloor: 1
+  MaxEnemiesPerFloor: 10
+  CommonWeight: 60
+  RareWeight: 30
+  EpicWeight: 10

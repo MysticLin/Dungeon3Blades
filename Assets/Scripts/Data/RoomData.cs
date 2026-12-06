@@ -12,7 +12,8 @@ namespace DungeonThreeBlades.Data
     /// 一层=一份roomdata，房间预制体里放刷怪点
     /// 只决定刷什么、刷几只
     /// </summary>
-    public class RoomData : MonoBehaviour
+    [CreateAssetMenu(fileName ="Room_Floor",menuName ="ThreeBlades/Room Data")]
+    public class RoomData : ScriptableObject
     {
         public int FloorIndex = 1;//第几层
         public GameObject RoomPrefab;

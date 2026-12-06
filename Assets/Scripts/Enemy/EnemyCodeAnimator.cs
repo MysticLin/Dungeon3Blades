@@ -59,7 +59,7 @@ namespace DungeonThreeBlades.Enemy
         public void SetFacing(int sign)
         {
             int effective=spriteFacesLeft?-sign:sign;
-            _facingSign = sign >= 0 ? 1 : -1;
+            _facingSign = effective >= 0 ? 1 : -1;
             ApplyScale();
         }
         public void PlayHurt() => _flashTimer = FlashiDuration;

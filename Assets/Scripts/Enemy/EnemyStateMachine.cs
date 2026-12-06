@@ -35,7 +35,7 @@ namespace DungeonThreeBlades.Enemy
             _stateTime = 0f;
             if (next == EnemyState.Attack)
             {
-                _hasHitThisAttack=true;
+                _hasHitThisAttack=false;
                 _enemy.CodeAnimator?.SetAttackWindup(true);
             }
             if (next == EnemyState.Hurt) _enemy.CodeAnimator?. PlayHurt();

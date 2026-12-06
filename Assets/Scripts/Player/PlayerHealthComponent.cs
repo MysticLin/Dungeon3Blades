@@ -36,7 +36,7 @@ namespace DungeonThreeBlades.Player
             _anim?.PlayHurt();
             StopAllCoroutines();
             StartCoroutine(HurtRoutine());
-
+            Debug.Log("玩家受击，剩余血量：" + Health.Current);
         }
         private IEnumerator HurtRoutine()
         {

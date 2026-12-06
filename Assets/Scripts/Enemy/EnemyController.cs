@@ -145,7 +145,8 @@ namespace DungeonThreeBlades.Enemy
             if(playerTransform==null||IsDead) return;
             Vector2 center = (Vector2)transform.position + Facing * AttackRange * 0.5f;
             var hits = Physics2D.OverlapCircleAll(center, AttackRange, playerHurtboxMask);
-            foreach(var hit in hits)
+            Debug.Log("敌人攻击判定，扫到：" + hits.Length);
+            foreach (var hit in hits)
             {
                 var target = hit.GetComponent<IDamageable>() ??
                     hit.GetComponentInParent<IDamageable>();

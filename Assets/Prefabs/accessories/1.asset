@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75eaf5f96915d3b40960400fee6f700d, type: 3}
+  m_Name: 1
+  m_EditorClassIdentifier: 
+  Id: 1
+  DisplayName: "\u9752\u7389\u6212\u6307"
+  Icon: {fileID: 2004024489, guid: a88ccee9454db514082eb47fc25053e3, type: 3}
+  Slot: 0
+  Rarity: 0
+  Description: "\u66B4\u51FB\u7387+0.05\n"
+  Modifiers:
+  - Stat: 3
+    Mode: 0
+    Value: 0.05
